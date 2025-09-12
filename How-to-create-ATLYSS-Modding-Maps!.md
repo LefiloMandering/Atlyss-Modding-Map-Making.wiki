@@ -40,7 +40,7 @@ Thunderkit is important to grab the ATLYSS scripts to create maps. Without Thund
 
 We're going to need the assets from ATLYSS into our Unity Project. In order to do this, we will use a tool called AssetRipper to obtain them.
 
-- [Install AssetRipper 1.1.8](https://github.com/AssetRipper/AssetRipper/releases/tag/1.1.8)](https://github.com/AssetRipper/AssetRipper/releases/tag/1.1.8) (`win_x64` if you are a windows user btw) as this version works the best. Extract it, and open up `AssetRipper.GUI.Free.exe` as this will open up on your browser with a command console. (Note this for later).
+- [Install AssetRipper 1.1.8](https://github.com/AssetRipper/AssetRipper/releases/tag/1.1.8) (`win_x64` if you are a windows user btw) as this version works the best. Extract it, and open up `AssetRipper.GUI.Free.exe` as this will open up on your browser with a command console. (Note this for later).
 - Within AssetRipper, navigate to `File > Settings` and change `Script Export Format` to `Dll Export Without Remaining`, check `Save Settings to Disk` and then save.
 
 <img width="1758" height="1079" alt="image" src="https://github.com/user-attachments/assets/b13ff7c4-2e4a-4a87-9ba9-da20a13d148d" />
