@@ -63,7 +63,7 @@ This is pretty simple but will take a while to import.
 - Once you are done with AssetRipper, go back to your Unity Project and navigate to `Assets` in the Project Tab.
 - On your file explorer where you have the assets, navigate back to `ExportedProjects` and drag `ATLYSS` folder to the project tab on Unity. (This may take up to 5-10 minutes depending on storage device speed. Don't have a shit laptop, i'm serious.)
 
-<img width="1240" height="720" alt="image" src="https://github.com/user-attachments/assets/153f4664-dcd6-440b-a1d0-1318967235c0" />
+<img width="1290" height="710" alt="image" src="https://github.com/user-attachments/assets/153f4664-dcd6-440b-a1d0-1318967235c0" />
 
 <img width="546" height="107" alt="image" src="https://github.com/user-attachments/assets/ae62a8bc-ca2f-4afc-8190-08b8bf5e7212" />
 
