@@ -48,7 +48,7 @@ We're going to need the assets from ATLYSS into our Unity Project. In order to d
 - Next we would want to head to `File > Open Folder` to open the file explorer. In the file explorer, navigate to your ATLYSS Local Files and click `Select Folder`. To make sure that it works, navigate to `View > Home` (or you can look at the command console).
 - Once selected, navigate to `Export > Export All Files` and select a folder (Do not do this in the Atlyss directory. I recommend creating a new folder and naming it however you want), and once selected, press `Export Unity Project`. (watch the console go brrrrr. My take up to 2-5 minutes depending on your storage drive speed).
 
-<img width="884" height="710" alt="image" src="https://github.com/user-attachments/assets/64e90321-c46f-4dd9-b1c0-25007142857a" />
+<img src="https://github.com/user-attachments/assets/64e90321-c46f-4dd9-b1c0-25007142857a" />
 
 - When extracted, go to your file explorer and navigate to `[FolderName]\\ExportedProject` (basically where you put the ripped contents) and change `Assets` to `ATLYSS`. Inside the so-called "ATLYSS" folder, remove the `Editor` and `Plugins` folders. And you are done. (Leave the file explorer open)
 
@@ -69,7 +69,7 @@ This is pretty simple but will take a while to import.
 
 - Once the ATLYSS folder is in unity, navigate to the `Scenes` folder in the `ATLYSS` folder. Go to `File > Build Settings` in unity, and drag all of the scenes into `Scenes in Build` and close the window. (do not Build or Build and Run)
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c69e78df-615f-4de3-bc97-c3a0a13b83ac" />
+<img src="https://github.com/user-attachments/assets/c69e78df-615f-4de3-bc97-c3a0a13b83ac" />
 
 - To test to make sure everything works, double click on `01_rootScene.unity` and press the play icon. If you see the main menu, good! (Ignore the black and blocky fire. That's because of the shaders that AssetRipper cannot decompile)
 
