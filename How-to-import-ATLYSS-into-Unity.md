@@ -43,7 +43,7 @@ We're going to need the assets from ATLYSS into our Unity Project. In order to d
 - [Install AssetRipper 1.1.8](https://github.com/AssetRipper/AssetRipper/releases/tag/1.1.8) (`win_x64` if you are a windows user btw) as this version works the best. Extract it, and open up `AssetRipper.GUI.Free.exe` as this will open up on your browser with a command console. (Note this for later).
 - Within AssetRipper, navigate to `File > Settings` and change `Script Export Format` to `Dll Export Without Remaining`, check `Save Settings to Disk` and then save.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3a0add13-acd5-4138-88dc-0e4c382940a5" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/3a0add13-acd5-4138-88dc-0e4c382940a5" />
 
 - Next we would want to head to `File > Open Folder` to open the file explorer. In the file explorer, navigate to your ATLYSS Local Files and click `Select Folder`. To make sure that it works, navigate to `View > Home` (or you can look at the command console).
 - Once selected, navigate to `Export > Export All Files` and select a folder (Do not do this in the Atlyss directory. I recommend creating a new folder and naming it however you want), and once selected, press `Export Unity Project`. (watch the console go brrrrr. My take up to 2-5 minutes depending on your storage drive speed).
