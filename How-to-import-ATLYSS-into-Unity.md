@@ -26,8 +26,9 @@ Thunderkit is important to grab the ATLYSS scripts to create maps. Without Thund
     - You will need to copy and paste this URL to the text window and click Add. -> https://github.com/PassivePicasso/ThunderKit.git
     
 <img width="276" height="157" alt="image" src="https://github.com/user-attachments/assets/981782a2-09d8-46b2-aecc-761d5fbbb4f2" />
-    
-<img width="1052" height="580" alt="image" src="https://github.com/user-attachments/assets/c030742c-bfa4-4f84-9731-0a7100e95511" />
+
+<img width="801" height="90" alt="image" src="https://github.com/user-attachments/assets/810785ee-2315-493b-8b04-2f73587cda85" />
+
     
 - Once Thunderkit is installed, it will open up the settings window. From there, quickly navigate to `Import Configurations`, turn off `Import Addressable Catalog` (it does nothing anyways), and change `Import Project Settings` to `Everything`.
 - 
