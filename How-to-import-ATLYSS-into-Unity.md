@@ -72,6 +72,7 @@ This is pretty simple but will take a while to import.
 
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c69e78df-615f-4de3-bc97-c3a0a13b83ac" />
 
+## (OPTIONAL)
 - To test to make sure everything works, double click on `01_rootScene.unity` and press the play icon. If you see the main menu, good! (Ignore the black and blocky fire. That's because of the shaders that AssetRipper cannot decompile)
 
 <img width="297" height="119" alt="image" src="https://github.com/user-attachments/assets/e87d8a08-e436-4fb0-9306-44d958b273ab" />
