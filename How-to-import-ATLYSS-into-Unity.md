@@ -92,8 +92,8 @@ Now that you have ATLYSS in Unity, we need to install Asset Bundle Browser for m
 <img width="826" height="90" alt="image" src="https://github.com/user-attachments/assets/d036e313-d731-4fc9-878e-c798af0c60a8" />
 
 - Once installed, you want to keep in note of 2 file formats. `mapbundle` and `scriptable`.
-`mapbundle`: basically what you need to load the map in Atlyss using MapLoader
-`scriptable`: for creating custom quests, creeps, items, and skills.
+  - `mapbundle`: basically what you need to load the map in Atlyss using MapLoader
+  - `scriptable`: for creating custom quests, creeps, items, and skills.
 - To use ABB, press a scene that you've created for a map and navigate to the `Inspector` on the right of Unity. Look at the bottom of the Inspector to see `Asset Labels`. On asset labels, the first box can be whatever the map name is, the second box will be for `mapbundle`. (If you are to create a `scriptable`, it should be named based on what you're trying to add as a custom entity or item or skill).
     
 <img width="517" height="96" alt="image" src="https://github.com/user-attachments/assets/1f116b6d-69db-40a2-bbeb-0b5ca9f086bf" />
