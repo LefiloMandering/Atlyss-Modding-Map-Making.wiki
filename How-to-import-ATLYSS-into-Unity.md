@@ -71,9 +71,9 @@ This is pretty simple but will take a while to import.
 
 <img width="546" height="107" alt="image" src="https://github.com/user-attachments/assets/ae62a8bc-ca2f-4afc-8190-08b8bf5e7212" />
 
+## (OPTIONAL)
 - Once the ATLYSS folder is in unity, navigate to the `Scenes` folder in the `ATLYSS` folder. Go to `File > Build Settings` in unity, and drag all of the scenes into `Scenes in Build` and close the window. (do not Build or Build and Run)
 
-## (OPTIONAL)
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c69e78df-615f-4de3-bc97-c3a0a13b83ac" />
 
 - To test to make sure everything works, double click on `01_rootScene.unity` and press the play icon. If you see the main menu, good! (Ignore the black and blocky fire. That's because of the shaders that AssetRipper cannot decompile)
