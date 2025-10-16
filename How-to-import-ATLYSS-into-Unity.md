@@ -5,6 +5,9 @@
 3. How to utilize AssetRipper to obtain ATLYSS assets.
 4. How to make sure ATLYSS works in Unity
 
+## What you need:
+- Git: https://git-scm.com/downloads (to download Thunderkit using the download link)
+
 # 1. How to install Unity
 
 - To start making maps, you would need to acquire **Unity Hub**, as well as the **Unity Game Engine**. Most specifically version `2022.3.62f1` as this is the version that ATLYSS uses.
