@@ -54,7 +54,7 @@ We're going to need the assets from ATLYSS into our Unity Project. In order to d
 
 <img src="https://github.com/user-attachments/assets/64e90321-c46f-4dd9-b1c0-25007142857a" />
 
-- When extracted, go to your file explorer and navigate to `[FolderName]\\ExportedProject` (basically where you put the ripped contents) and change `Assets` to `ATLYSS`. Inside the so-called "ATLYSS" folder, remove the `Editor` and `Plugins` folders. And you are done. (Leave the file explorer open)
+- When extracted, go to your file explorer and navigate to `[FolderName]\\ExportedProject` (basically where you put the ripped contents) and change `Assets` to `ATLYSS`. Inside the so-called "ATLYSS" folder, delete the `Editor` and `Plugins` folders (you can't do much with them, they're useless). And you are done. (Leave the file explorer open)
 
 <img width="686" height="233" alt="image" src="https://github.com/user-attachments/assets/e792fc49-93f0-445f-b6bd-07ba13d967a8" />
 
