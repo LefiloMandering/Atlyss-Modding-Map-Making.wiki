@@ -37,7 +37,7 @@ Thunderkit is important to grab the ATLYSS scripts to create maps. Without Thund
 - 
 <img width="1052" height="580" alt="image" src="https://github.com/user-attachments/assets/0dc4f0ff-d08f-4893-b848-00b24b633705" />
 
-- Navigate to `Thunderkit Settings`, and enter the ATLYSS game path and executable by using the `Browse` button. (You can find the executable and path by basically going into steam, right clicking ATLYSS and navigate to `Manage > Browse Local Files`). While you are there, check both `Generate Thunderkit Assets Project` and `Fix Local Disk Packages`
+- Navigate to `Thunderkit Settings`, and enter the ATLYSS game path and executable (`.exe`) by using the `Browse` button. (You can find the executable and path by basically going into steam, right clicking ATLYSS and navigate to `Manage > Browse Local Files`). While you are there, check both `Generate Thunderkit Assets Project` and `Fix Local Disk Packages`
 - Once you have done the previous step, press `Import`. Thunderkit will attempt to find and reference the ATLYSS scripts. When it tells you to restart project, restart it. (and if it tells you again, do it again). Once you have done restarting the project, you can check to see if the scripts have been installed by going into the Package Manager and seeing `ATLYSS 0.0.1 Custom`.
 
 # 3. How to install and use AssetRipper
@@ -49,7 +49,7 @@ We're going to need the assets from ATLYSS into our Unity Project. In order to d
 
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/3a0add13-acd5-4138-88dc-0e4c382940a5" />
 
-- Next we would want to head to `File > Open Folder` to open the file explorer. In the file explorer, navigate to your ATLYSS Local Files and click `Select Folder`. To make sure that it works, navigate to `View > Home` (or you can look at the command console).
+- Next we would want to head to `File > Open Folder` to open the file explorer. In the file explorer, navigate to your ATLYSS Local Files (the main directory of ATLYSS) and click `Select Folder`. To make sure that it works, navigate to `View > Home` (or you can look at the command console).
 - Once selected, navigate to `Export > Export All Files` and select a folder (Do not do this in the Atlyss directory. I recommend creating a new folder and naming it however you want), and once selected, press `Export Unity Project`. (watch the console go brrrrr. My take up to 2-5 minutes depending on your storage drive speed).
 
 <img src="https://github.com/user-attachments/assets/64e90321-c46f-4dd9-b1c0-25007142857a" />
