@@ -10,9 +10,9 @@
 
 # 1. How to install Unity
 
-- To start making maps, you would need to acquire **Unity Hub**, as well as the **Unity Game Engine**. Most specifically version `2022.3.62f1` as this is the version that ATLYSS uses.
-    - You can get the unity installation in https://unity.com/releases/editor/whats-new/2022.3.62f1*
-- When inside Unity Hub, Click on `New Project`, ensure that the version is exactly `2022.3.62f1` as well as the core being `3D (Built-In Render Pipeline)`. Change the project from cloud to local and make sure to set the location of the unity project. (I recommend to put the unity project in a drive that has sufficient space).
+- To start making maps, you would need to acquire **Unity Hub**, as well as the **Unity Game Engine**. Most specifically version `2022.3.62f2` as this is the version that ATLYSS uses.
+    - You can get the unity installation in https://unity.com/releases/editor/whats-new/2022.3.62f2*
+- When inside Unity Hub, Click on `New Project`, ensure that the version is exactly `2022.3.62f2` as well as the core being `3D (Built-In Render Pipeline)`. Change the project from cloud to local and make sure to set the location of the unity project. (I recommend to put the unity project in a drive that has sufficient space).
     
 <img width="488" height="275" alt="image" src="https://github.com/user-attachments/assets/5e6de3ce-d084-4864-afab-3a253e71ff6e" />
     
