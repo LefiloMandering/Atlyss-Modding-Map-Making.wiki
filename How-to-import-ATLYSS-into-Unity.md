@@ -1,6 +1,6 @@
 # Disclaimers ⚠️
 - We're not building / creating our own ATLYSS version. These are decompiled scripts of atlyss that we will utilize in Map Making.
-- Do note that AssetRipper and AssetBundle do not contain scripts inside them. These are only references.
+- Do note that AssetRipper and AssetBundle do not contain C# scripts inside them. These are only references.
 
 ## You will understand the following information:
 
