@@ -11,4 +11,4 @@ Welcome to the Atlyss-Modding-Map-Making wiki!
 Maploader is a **required** helper mod to load maps contained in an asset bundle. It looks through the plugins folder and finds bundles that end with `.mapbundle`. It will load them and make a portal for each bundle. The portal caption will be the name of the scene that was bundled, and the mod's icon will float above it if an `icon.png` is present in the same directory as the mapbundle. The portals will appear on the spawn platform in Sanctum. You can also use the world portal to teleport to custom maps.
 
 [Download Maploader on Thunderstore](https://thunderstore.io/c/atlyss/p/FireNoobsta/MapLoader/)
-> NOTE: When making a map, DO NOT use stuff from Sanctum that has a Network Identifier.
+> NOTE: When making a map, DO NOT use stuff from Sanctum that has a Network Identifier. If so, your map will instantly break in multiplayer.
