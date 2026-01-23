@@ -74,10 +74,6 @@ You shouldn’t modify the `Network Identity` component in the Inspector, and yo
 
 This is why, for example, entering a map that shares the same Network Identity setup as another map can break the transition. When both versions of the object appear at once, Mirror detects the duplicate `NetIDs` and prevents them from functioning.
 
-Here's an example of that happening in Fray Valley. Two portals of the same NetIDs existing in the same scene, causing Mirror to not make it functional.
-
-<img width="1871" height="194" alt="image" src="https://github.com/user-attachments/assets/1f370878-8598-4246-a381-9ceb093b89fd" />
-
 To prevent this issue, you need to place a **vanilla network object** into your scene. These objects already come with valid `Network Identity` data, including a proper `NetID`, which the MapLoader cannot generate on its own.
 Repeat this process for every `Portal`, `MapInstance`, or `_Environment` you plan to use. Doing so ensures each one has a unique identity and prevents duplicated `NetIDs` from appearing in the same scene or during transitions.
 
