@@ -70,12 +70,12 @@ When you have the object in your scene, you are allowed to do anything you want 
 When you are done with said object, you can test your map in multiplayer to see if the client user (your friend or maybe Marioalexsan) can enter the portal just fine.
 
 ## 3. What not to do with the Network Component.
-You shouldn’t modify the `Network Identity` component in the Inspector, and you also shouldn’t duplicate objects that share the same `Network Identity` data. Mirror assigns each networked object a unique `NetID` at runtime, and if two objects with the same identity appear in the same scene or during a transition, Mirror’s safety checks will disable them.
+You shouldn’t modify the `Network Identity` component in the Inspector, and you also shouldn’t duplicate objects that share the same `Network Identity` data. Mirror assigns each networked object a unique NetID at runtime, and if two objects with the same identity appear in the same scene or during a transition, Mirror’s safety checks will disable them.
 
-This is why, for example, entering a map that shares the same Network Identity setup as another map can break the transition. When both versions of the object appear at once, Mirror detects the duplicate `NetIDs` and prevents them from functioning.
+This is why, for example, entering a map that shares the same Network Identity setup as another map can break the transition. When both versions of the object appear at once, Mirror detects the duplicate NetIDs and prevents them from functioning.
 
-To prevent this issue, you need to place a **vanilla network object** into your scene. These objects already come with valid `Network Identity` data, including a proper `NetID`, which the MapLoader cannot generate on its own.
-Repeat this process for every `Portal`, `MapInstance`, or `_Environment` you plan to use. Doing so ensures each one has a unique identity and prevents duplicated `NetIDs` from appearing in the same scene or during transitions.
+To prevent this issue, you need to place a **vanilla network object** into your scene. These objects already come with valid `Network Identity` data, including a proper NetID, which the MapLoader cannot generate on its own.
+Repeat this process for every `Portal`, `MapInstance`, or `_Environment` you plan to use. Doing so ensures each one has a unique identity and prevents duplicated NetIDs from appearing in the same scene or during transitions.
 
 It's pretty easy however a bit annoying to understand. That's why we rely on asking other map developers for help in case any of this seems very confusing.
 Happy Mapping!
