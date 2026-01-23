@@ -7,7 +7,7 @@
 A **Network Identifier** in Mirror is just the `netId` that Mirror gives to every networked object so the server and clients know which object is which.
 A network object is what the server uses to control, synchronize, and spawn over the network. Without the network identifier, networked objects will not function as normal.
 
-### A networked object will be the following:
+- A networked object will be the following:
 1. `_Evnrionment`
 2. `Portal` (a portal that transitions you to another scene)
 3. `MapInstance`
