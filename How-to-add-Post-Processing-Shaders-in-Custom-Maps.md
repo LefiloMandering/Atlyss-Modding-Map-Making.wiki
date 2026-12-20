@@ -79,3 +79,9 @@ Lighting, exposure, and AO often look different in-game, so expect to tweak valu
 - Keep Bloom and DOF subtle to avoid weird bright game objects and blurry maps.
 - Duplicate your profile before experimenting so you can revert easily.
 - Test with a player character in the scene, since some effects react differently to character models than to the environment (you can use the poon.fbx provided in the Atlyss asset rip.)
+
+## More Information
+
+For more information, Check out the official documentation for Post Processing Stack v2 by Unity.
+- [Post Processing Stack v2 Documentation](https://docs.unity3d.com/Packages/com.unity.postprocessing@3.4/manual/index.html)
+- [Getting Started](https://docs.unity3d.com/Packages/com.unity.postprocessing@3.4/manual/Quick-start.html)
